@@ -103,7 +103,7 @@ AudioContext.destination    ChannelSplitterNode(2)
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/web-audio-step-sequencer.git
+git clone https://github.com/mmy-lana/web-audio-step-sequencer.git
 cd web-audio-step-sequencer
 
 # Install dependencies
