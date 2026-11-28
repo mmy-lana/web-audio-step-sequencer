@@ -71,14 +71,14 @@ export function TransportControls({
   const playStopGroup = (
     <div className="flex items-center gap-1">
       <PushButton
-        label={isPlaying ? 'Pause' : 'Play'}
+        label="Start/Stop"
         onClick={onTogglePlay}
         isActive={isPlaying}
         color="emerald"
         variant="primary"
         size="md"
         disabled={!isPowered}
-        ariaLabel={isPlaying ? 'Pause transport' : 'Start transport'}
+        ariaLabel={isPlaying ? 'Stop transport' : 'Start transport'}
       />
       <PushButton
         label="Stop"
@@ -108,7 +108,7 @@ export function TransportControls({
           onClick={() => onChangeBpm(bpm + BPM_NUDGE_STEP)}
           variant="secondary"
           size="sm"
-          className="min-h-[44px]! px-2! md:min-h-[22px]!"
+          className="min-h-[44px]! px-2! md:min-h-[24px]!"
         />
         <PushButton
           label="−"
@@ -116,7 +116,7 @@ export function TransportControls({
           onClick={() => onChangeBpm(bpm - BPM_NUDGE_STEP)}
           variant="secondary"
           size="sm"
-          className="min-h-[44px]! px-2! md:min-h-[22px]!"
+          className="min-h-[44px]! px-2! md:min-h-[24px]!"
         />
       </div>
       <KnobRotary

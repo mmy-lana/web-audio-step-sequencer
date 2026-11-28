@@ -9,10 +9,10 @@ A hardware-inspired 8-track step sequencer and 16-pad performance soundboard run
 ## Highlights
 
 * **Pure Algorithmic Synthesis:** Zero external sample files or network audio requests. Drums (808/909-style kicks, snares, hats, claps, toms) and subtractive lead voices are synthesized mathematically in real time using native `AudioNode` primitives.
-* **Jitter-Free Lookahead Clock:** Implements Chris Wilson's Web Audio scheduling architecture with a 25ms interval lookahead window, guaranteeing microsecond precision regardless of main-thread UI operations.
+* **Jitter-Free Lookahead Clock:** Implements Chris Wilson's Web Audio scheduling architecture with a 25ms interval lookahead window and a 100ms schedule-ahead horizon, delivering sample-accurate scheduling anchored to `AudioContext.currentTime` under normal load; main-thread stalls over 200ms trigger a clock resync to keep the beat.
 * **Hardware Synthesizer UI:** Tactile rotary potentiometers with vertical pointer-capture physics, domed LED diodes with static glow palettes, seven-segment tempo displays, and mechanical toggle switches.
 * **Tactile Performance Pads:** 4x4 silicone pad matrix designed for sub-10ms trigger response on `pointerdown`, complete with zero-latency hardware keyboard hotkeys (`1234`, `QWER`, `ASDF`, `ZXCV`).
-* **Non-Blocking Preset Management:** 8 genre-seeded pattern banks (Electro, Deep House, Techno, Boom Bap, Synthwave, Drum & Bass, Dub Chord, Trap) with debounced LocalStorage persistence and sanitized JSON import/export.
+* **Non-Blocking Preset Management:** 8 genre-seeded pattern banks (Electro, Deep House, Techno, Boom Bap, Synthwave, Drum & Bass, Dub Chord, Trap) with debounced LocalStorage persistence and sanitized JSON import/export. All eight banks are factory presets shipped with the app — original patterns and purely algorithmic sound design, with no third-party patterns, samples, or borrowed audio.
 
 ---
 
@@ -22,7 +22,7 @@ A hardware-inspired 8-track step sequencer and 16-pad performance soundboard run
 * **UI & Core:** React 19, TypeScript (Strict Mode)
 * **Styling:** Tailwind CSS v4 (CSS-first `@theme` configuration, zero runtime class interpolation)
 * **Audio Engine:** Pure Web Audio API (`AudioContext`, `BiquadFilterNode`, `WaveShaperNode`, `DelayNode`, `DynamicsCompressorNode`, `StereoPannerNode`)
-* **State Management:** Zustand (Curried selectors with `useShallow`)
+* **State Management:** Zustand (Curried `create<T>()` store with primitive selectors)
 * **Data Validation:** Zod (Runtime JSON import validation, depth limiters, prototype-pollution revivers)
 * **Package Manager:** pnpm
 

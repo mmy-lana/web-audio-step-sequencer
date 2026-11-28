@@ -8,8 +8,35 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://web-audio-step-sequencer.vercel.app'),
   title: 'Web Audio Step Sequencer & Soundboard',
   description: 'Hardware synthesizer style step-sequencer and soundboard',
+  icons: {
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/favicon.ico', sizes: '256x256' },
+    ],
+  },
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    type: 'website',
+    url: '/',
+    siteName: 'Web Audio Step Sequencer',
+    title: 'Web Audio Step Sequencer & Soundboard',
+    description: 'Hardware synthesizer style step-sequencer and soundboard',
+    locale: 'en',
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Web Audio Step Sequencer & Soundboard',
+    description: 'Hardware synthesizer style step-sequencer and soundboard',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({

@@ -2,11 +2,12 @@
   "name": "web-audio-step-sequencer",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "pnpm run typecheck",
     "typecheck": "tsc --noEmit",
     "verify:defaults": "tsx scripts/verify-defaults.ts",
     "verify:store": "tsx scripts/verify-store.ts",
@@ -16,23 +17,26 @@
     "verify": "pnpm run typecheck && pnpm run verify:defaults && pnpm run verify:store && pnpm run verify:render && pnpm run verify:engine && pnpm run verify:hydration",
     "gate": "pnpm run verify && pnpm run build"
   },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
-    "next": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "zod": "latest",
-    "zustand": "latest"
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7",
+    "zustand": "^5.0.16"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "latest",
+    "@tailwindcss/postcss": "^4.3.4",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "latest",
-    "@types/react": "latest",
-    "@types/react-dom": "latest",
-    "jsdom": "^30.1.1",
-    "postcss": "latest",
-    "tailwindcss": "latest",
-    "tsx": "latest",
-    "typescript": "latest"
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^30.1.3",
+    "postcss": "^8.5.32",
+    "tailwindcss": "^4.3.4",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   }
 }

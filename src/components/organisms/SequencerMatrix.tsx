@@ -279,7 +279,7 @@ export function SequencerMatrix({ variant, className = '' }: SequencerMatrixProp
         <div className="flex min-w-max flex-col gap-1.5 pb-1">
           {/* Step ruler, aligned with the column track. */}
           <div className="flex items-center gap-1.5">
-            <div className="sticky left-0 z-20 w-[188px] shrink-0 bg-chassis-bg" aria-hidden="true" />
+            <div className="sticky left-0 z-20 w-[216px] shrink-0 bg-chassis-bg" aria-hidden="true" />
             <div className="flex items-center gap-1">
               {visibleIndices.map((stepIndex) => (
                 <span
@@ -298,7 +298,7 @@ export function SequencerMatrix({ variant, className = '' }: SequencerMatrixProp
             const isAudible = isTrackAudible(pattern.tracks, trackIndex);
             return (
               <div key={track.id} className="flex items-center gap-1.5">
-                <div className="sticky left-0 z-20 w-[188px] shrink-0 bg-chassis-bg">
+                <div className="sticky left-0 z-20 w-[216px] shrink-0 bg-chassis-bg">
                   <TrackHeader
                     track={track}
                     compact

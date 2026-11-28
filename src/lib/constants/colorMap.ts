@@ -22,7 +22,7 @@ export const COLOR_MAP: Record<TrackColor, ColorDefinition> = {
     borderActive: 'border-[#ffb703]',
     borderInactive: 'border-[#402d00]',
     textActive: 'text-[#ffb703]',
-    textInactive: 'text-[#805b00]',
+    textInactive: 'text-[#9d8751]',
     glowClass: 'shadow-[0_0_8px_#ffb703,0_0_14px_rgba(255,183,3,0.5)]',
   },
   crimson: {
@@ -30,8 +30,8 @@ export const COLOR_MAP: Record<TrackColor, ColorDefinition> = {
     ledOff: 'bg-[#400015]',
     borderActive: 'border-[#ff0055]',
     borderInactive: 'border-[#400015]',
-    textActive: 'text-[#ff0055]',
-    textInactive: 'text-[#80002b]',
+    textActive: 'text-[#ff3578]',
+    textInactive: 'text-[#b9778d]',
     glowClass: 'shadow-[0_0_8px_#ff0055,0_0_14px_rgba(255,0,85,0.5)]',
   },
   cyan: {
@@ -40,7 +40,7 @@ export const COLOR_MAP: Record<TrackColor, ColorDefinition> = {
     borderActive: 'border-[#00f0ff]',
     borderInactive: 'border-[#003c40]',
     textActive: 'text-[#00f0ff]',
-    textInactive: 'text-[#007880]',
+    textInactive: 'text-[#4f9599]',
     glowClass: 'shadow-[0_0_8px_#00f0ff,0_0_14px_rgba(0,240,255,0.5)]',
   },
   emerald: {
@@ -49,7 +49,7 @@ export const COLOR_MAP: Record<TrackColor, ColorDefinition> = {
     borderActive: 'border-[#00ff66]',
     borderInactive: 'border-[#00401a]',
     textActive: 'text-[#00ff66]',
-    textInactive: 'text-[#008033]',
+    textInactive: 'text-[#4f996c]',
     glowClass: 'shadow-[0_0_8px_#00ff66,0_0_14px_rgba(0,255,102,0.5)]',
   },
   violet: {
@@ -57,8 +57,8 @@ export const COLOR_MAP: Record<TrackColor, ColorDefinition> = {
     ledOff: 'bg-[#370030]',
     borderActive: 'border-[#b5179e]',
     borderInactive: 'border-[#370030]',
-    textActive: 'text-[#b5179e]',
-    textInactive: 'text-[#6d0e5f]',
+    textActive: 'text-[#e741cf]',
+    textInactive: 'text-[#b773ad]',
     glowClass: 'shadow-[0_0_8px_#b5179e,0_0_14px_rgba(181,23,158,0.5)]',
   },
   orange: {
@@ -67,7 +67,7 @@ export const COLOR_MAP: Record<TrackColor, ColorDefinition> = {
     borderActive: 'border-[#f77f00]',
     borderInactive: 'border-[#472400]',
     textActive: 'text-[#f77f00]',
-    textInactive: 'text-[#8f4900]',
+    textInactive: 'text-[#aa825a]',
     glowClass: 'shadow-[0_0_8px_#f77f00,0_0_14px_rgba(247,127,0,0.5)]',
   },
   electric_blue: {
@@ -75,8 +75,8 @@ export const COLOR_MAP: Record<TrackColor, ColorDefinition> = {
     ledOff: 'bg-[#0e163b]',
     borderActive: 'border-[#4361ee]',
     borderInactive: 'border-[#0e163b]',
-    textActive: 'text-[#4361ee]',
-    textInactive: 'text-[#203496]',
+    textActive: 'text-[#6a82f2]',
+    textInactive: 'text-[#7d87bc]',
     glowClass: 'shadow-[0_0_8px_#4361ee,0_0_14px_rgba(67,97,238,0.5)]',
   },
   lime: {
@@ -85,7 +85,7 @@ export const COLOR_MAP: Record<TrackColor, ColorDefinition> = {
     borderActive: 'border-[#ccff00]',
     borderInactive: 'border-[#334000]',
     textActive: 'text-[#ccff00]',
-    textInactive: 'text-[#668000]',
+    textInactive: 'text-[#83914b]',
     glowClass: 'shadow-[0_0_8px_#ccff00,0_0_14px_rgba(204,255,0,0.5)]',
   },
 };
